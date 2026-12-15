@@ -1,0 +1,13 @@
+logs/
+__pycache__/
+*.pyc
+.venv/
+dist/AppDir/
+dist/PenLink-x86_64.AppImage
+android/build/
+android/keystore/
+*.jks
+*.log
+.DS_Store
+
+CONTEXTO-OPENCODE.md
