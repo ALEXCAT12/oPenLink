@@ -1,0 +1,6 @@
+oPenLink is dual-licensed by component:
+
+- Linux side (daemon, GUI, AppImage source): GNU General Public License v3.0 only. See LICENSE-GPL-3.0.txt.
+- Android app (APK source): GNU Affero General Public License v3.0 only. See LICENSE-AGPL-3.0.txt.
+
+Each source file carries the corresponding SPDX-License-Identifier header.
